@@ -37,6 +37,8 @@ importers:
 
   livekit-plugins/livekit-plugins-openai: {}
 
+  livekit-plugins/livekit-plugins-playht: {}
+
   livekit-plugins/livekit-plugins-rag: {}
 
   livekit-plugins/livekit-plugins-silero: {}
